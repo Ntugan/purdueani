@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .sliding_heart{
+            position: absolute;
+
+            width: 100px;
+
+            height: 100px;
+
+            top: 0;
+
+            background-image:url(heart.png);
+
+            background-size: contain;
+
+            background-repeat: no-repeat;
+
+            animation-duration: 3s;
+
+            animation-name: slide;
+
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes slide {
+
+            from { left: 0; }
+
+            to {left: 80%; }
+        }
+
+        .moving_train {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            top: 0;
+            background-image:url(train.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+            animation-duration: 3s;
+            animation-name: moving;
+            animation-iteration-count: infinite;
+        }
+
+        
+        @keyframes moving {
+            0%   {left:35%; top:10%;}
+
+            100% { left:57%; top:70%;}
+        }
+
+        .wrapper{
+            background-image: url(map.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+            height: 650px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+
+
+        <div class="moving_train"></div>
+    </div>
+</body>
+</html>
